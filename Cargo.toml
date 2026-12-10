@@ -17,8 +17,8 @@ crate-type = ["cdylib"]
 [dependencies]
 # The VIper framework, pinned by commit. To move to a newer VIper, change both revs and run
 # `cargo update -p viper`.
-viper = { git = "https://github.com/viper-community/viper", rev = "aa18256e3c71914611f2b8a10b905bcfebcb8126" }
-viper-rt = { git = "https://github.com/viper-community/viper", rev = "aa18256e3c71914611f2b8a10b905bcfebcb8126" }
+viper = { git = "https://github.com/viper-community/viper", rev = "707533a13b7d2d2ee6480016134fae0493773d65" }
+viper-rt = { git = "https://github.com/viper-community/viper", rev = "707533a13b7d2d2ee6480016134fae0493773d65" }
 
 [profile.dev]
 panic = "abort"
