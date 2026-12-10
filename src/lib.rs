@@ -52,6 +52,13 @@ fn register(m: &mut Mod) {
         settings.set(SETTING, on)?;
         settings.save()?;
 
+        // NPC speech (uncomment to try): the nearest ped answers in a bubble over their head (or on
+        // the subtitle line when out of sight). VIper draws, times and clears it; see "NPC speech"
+        // in docs/writing-a-mod.md.
+        // if let Ok(ped) = g.closest_ped(10.0) {
+        //     let _ = viper::speech::say(g, &ped, "Show-off.", viper::speech::SayOpts::new().name("Stranger"));
+        // }
+
         let state = if on { "on" } else { "off" };
         g.notify(&format!("Endless stamina {state}. Press {key} to switch it."))
     });
